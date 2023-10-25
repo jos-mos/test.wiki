@@ -1,4 +1,9 @@
-# h1 Welcome to the test wiki!
+# h1 Welcome to the test wiki!----
+. 1
+. 2
+. 3
+----
+
 ## h2 ##### Table of Contents 
 ###  h3  test
 [Headers](#headers)  
@@ -6,3 +11,4 @@
 ...snip...    
 <a name="headers"/>
 ## Headers
+
